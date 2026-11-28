@@ -31,13 +31,13 @@ class _ExportSection extends StatelessWidget {
       children: [
         PanelSectionLabel(lang.get('panel_export')),
         _ExportPanel(
-          lang: lang, 
+          lang: lang,
           options: exportOptions,
           hasSelection: hasSelection,
           poiCategories: poiCategories,
-          onChanged: onChanged, 
+          onChanged: onChanged,
           onRunExport: onRunExport,
-          isExporting: isExporting, 
+          isExporting: isExporting,
           storage: storage,
         ),
         if (lastExportedFiles.isNotEmpty) ...[
@@ -87,7 +87,7 @@ class _ExportPanelState extends State<_ExportPanel> {
       if (list.isNotEmpty && mounted) {
         setState(() => _converters = list);
         if (!list.contains(widget.options.converterName)) {
-           widget.onChanged(widget.options.copyWith(converterName: list.first));
+          widget.onChanged(widget.options.copyWith(converterName: list.first));
         }
       }
     });
@@ -132,6 +132,7 @@ class _ExportPanelState extends State<_ExportPanel> {
         _toggle(widget.lang.get('export_map'), widget.options.exportFullMap, (v) => widget.onChanged(widget.options.copyWith(exportFullMap: v))),
         _toggle(widget.lang.get('export_provinces_zip'), widget.options.exportProvincesZip, (v) => widget.onChanged(widget.options.copyWith(exportProvincesZip: v))),
         _toggle(widget.lang.get('export_target_only'), widget.options.exportTargetProvinceOnly, widget.hasSelection ? (v) => widget.onChanged(widget.options.copyWith(exportTargetProvinceOnly: v)) : null),
+        _toggle(widget.lang.get('export_native_cache'), widget.options.exportNativeCache, (v) => widget.onChanged(widget.options.copyWith(exportNativeCache: v))),
         for (final category in widget.poiCategories)
           _toggle(
             category['label']?.toString() ?? category['id']?.toString() ?? '',

@@ -77,12 +77,13 @@
   "export_map": "Provinces Map",
   "export_provinces_zip": "Provinces Archive (.zip)",
   "export_target_only": "Target province only",
+  "export_native_cache": "Native Map Cache (map_cache.bin)",
   "export_btn_exporting": "Exporting...",
   "export_btn_export": "Export selected",
   "export_dialog_title": "Export file",
 
   "dialog_cancel": "Cancel",
-  
+
   "dialog_load_title": "Load New Scenario",
   "dialog_load_format": "Format / Converter",
   "dialog_load_map_file": "Map File",
@@ -99,6 +100,8 @@
   "dialog_overlap_title": "Overlap Detected",
   "dialog_overlap_desc": "The province crosses paths with the ones listed below (Might be a Bounding Box false positive). Select which ones to CLIP:",
   "dialog_overlap_province": "Province {id}",
+  "dialog_overlap_select_all": "Select All",
+  "dialog_overlap_unselect_all": "Unselect All",
   "dialog_overlap_cancel": "Cancel Drawing",
   "dialog_overlap_ignore": "Ignore (Save Normally)",
   "dialog_overlap_clip": "Clip and Save",
@@ -149,6 +152,7 @@
 
   "dialog_island_title": "Diagonal Connection Detected",
   "dialog_island_desc": "In Grand Strategy games, diagonal connections to islands often cause rendering anomalies. We suggest correcting it to an orthogonal ('L') connection.",
+  "dialog_island_drag": "Drag to move",
   "dialog_island_toggle": "Toggle Path (1 / 2)",
   "dialog_island_confirm": "Confirm Correction",
   "dialog_island_ignore": "Keep Diagonal",
@@ -171,7 +175,7 @@
   "lang_delete_confirm_desc": "Are you sure you want to delete \"{name}\"? This language pack and its flag will be permanently removed.",
   "btn_delete": "Delete",
   "delete_success": "Successfully deleted!",
-  
+
   "update_available_title": "Update Available",
   "update_available_desc": "A new version of KatsPE is available! You are using {local}, but {remote} is out. Please update to get the latest features and bug fixes.",
   "btn_ignore": "Ignore",

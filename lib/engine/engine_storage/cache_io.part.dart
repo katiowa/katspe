@@ -51,6 +51,10 @@ mixin _CacheIO on _EngineStorageBase, _PathsIO {
     }
   }
 
+  Future<Uint8List> serializeMapCache(EngineMapData data) async {
+    return Isolate.run(() => _buildFlatBuffer(data));
+  }
+
   Future<void> _writeMapCache(EngineMapData data) async {
     final file = await _mapCacheFile;
     final Uint8List bytes = await Isolate.run(() => _buildFlatBuffer(data));

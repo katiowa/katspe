@@ -10,6 +10,7 @@ class ExportOptions {
   final bool exportFullMap;
   final bool exportTargetProvinceOnly;
   final bool exportProvincesZip;
+  final bool exportNativeCache;
   final int? targetProvinceId;
 
   /// Which POI category ids (whatever the active converter's Lua
@@ -30,6 +31,7 @@ class ExportOptions {
     this.exportFullMap = true,
     this.exportTargetProvinceOnly = false,
     this.exportProvincesZip = false,
+    this.exportNativeCache = false,
     this.targetProvinceId,
     this.exportPoiCategories = const {},
     this.converterName,
@@ -39,6 +41,7 @@ class ExportOptions {
     bool? exportFullMap,
     bool? exportTargetProvinceOnly,
     bool? exportProvincesZip,
+    bool? exportNativeCache,
     int? targetProvinceId,
     Set<String>? exportPoiCategories,
     String? converterName,
@@ -48,13 +51,18 @@ class ExportOptions {
         exportTargetProvinceOnly:
             exportTargetProvinceOnly ?? this.exportTargetProvinceOnly,
         exportProvincesZip: exportProvincesZip ?? this.exportProvincesZip,
+        exportNativeCache: exportNativeCache ?? this.exportNativeCache,
         targetProvinceId: targetProvinceId ?? this.targetProvinceId,
         exportPoiCategories: exportPoiCategories ?? this.exportPoiCategories,
         converterName: converterName ?? this.converterName,
       );
 
   bool get hasAnythingSelected =>
-      exportFullMap || exportTargetProvinceOnly || exportProvincesZip || exportPoiCategories.isNotEmpty;
+      exportFullMap ||
+      exportTargetProvinceOnly ||
+      exportProvincesZip ||
+      exportNativeCache ||
+      exportPoiCategories.isNotEmpty;
 }
 
 class ExportResult {
@@ -69,8 +77,14 @@ Future<ExportResult> runExport({
 }) async {
   final written = <String>[];
 
+  if (options.exportNativeCache) {
+    final bytes = await mapRepository.storage.serializeMapCache(mapRepository.mapData);
+    final path = await saveFile(mapRepository.config.cacheFileName, bytes);
+    if (path != null) written.add(path);
+  }
+
   if (options.converterName == null) return ExportResult(written);
-  
+
   // Resolve qual é a extensão preferida do formato atual de forma nativa e sem hardcode
   final info = await mapRepository.storage.getConverterDisplayInfo(options.converterName!);
   final ext = info?.supportedExtensions.isNotEmpty == true ? info!.supportedExtensions.first : 'txt';
@@ -85,7 +99,7 @@ Future<ExportResult> runExport({
 
   if (options.exportTargetProvinceOnly && options.targetProvinceId != null) {
     var text = await mapRepository.exportSingleProvinceFile(options.targetProvinceId!, options.converterName!);
-    
+
     if (text == null) {
       final p = mapRepository.mapData.findById(options.targetProvinceId!);
       if (p != null) {
@@ -94,7 +108,7 @@ Future<ExportResult> runExport({
     }
 
     if (text != null) {
-      final path = await saveFile('${options.targetProvinceId}.$ext', Uint8List.fromList(utf8.encode(text)));
+      final path = await saveFile('${options.targetProvinceId}', Uint8List.fromList(utf8.encode(text)));
       if (path != null) written.add(path);
     }
   }
@@ -116,7 +130,7 @@ Future<ExportResult> runExport({
       text ??= '${prov.pointsX.join(',')};${prov.pointsY.join(',')}';
 
       filesToZip.add({
-        'name': '${prov.id}.$ext',
+        'name': '${prov.id}',
         'bytes': utf8.encode(text),
       });
     }

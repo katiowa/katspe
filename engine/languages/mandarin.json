@@ -77,12 +77,13 @@
   "export_map": "省份地图",
   "export_provinces_zip": "省份压缩包 (.zip)",
   "export_target_only": "仅目标省份",
+  "export_native_cache": "原生地图缓存 (map_cache.bin)",
   "export_btn_exporting": "正在导出...",
   "export_btn_export": "导出所选",
   "export_dialog_title": "导出文件",
 
   "dialog_cancel": "取消",
-  
+
   "dialog_load_title": "加载新场景",
   "dialog_load_format": "格式 / 转换器",
   "dialog_load_map_file": "地图文件",
@@ -99,6 +100,8 @@
   "dialog_overlap_title": "检测到重叠",
   "dialog_overlap_desc": "该省份与下列省份存在重叠（可能是包围盒的误报）。请选择要裁剪 (CLIP) 哪些省份：",
   "dialog_overlap_province": "省份 {id}",
+  "dialog_overlap_select_all": "全选",
+  "dialog_overlap_unselect_all": "取消全选",
   "dialog_overlap_cancel": "取消绘制",
   "dialog_overlap_ignore": "忽略（正常保存）",
   "dialog_overlap_clip": "裁剪并保存",
@@ -149,6 +152,7 @@
 
   "dialog_island_title": "检测到对角线连接",
   "dialog_island_desc": "在大战略游戏中，岛屿的对角线连接往往会导致渲染异常。我们建议将其修正为正交（'L' 形）连接。",
+  "dialog_island_drag": "拖动以移动",
   "dialog_island_toggle": "切换路径 (1 / 2)",
   "dialog_island_confirm": "确认修正",
   "dialog_island_ignore": "保留对角线",

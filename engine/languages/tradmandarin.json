@@ -77,12 +77,13 @@
   "export_map": "省份地圖",
   "export_provinces_zip": "省份壓縮檔 (.zip)",
   "export_target_only": "僅目標省份",
+  "export_native_cache": "原生本地地圖快取 (map_cache.bin)",
   "export_btn_exporting": "正在匯出...",
   "export_btn_export": "匯出所選",
   "export_dialog_title": "匯出檔案",
 
   "dialog_cancel": "取消",
-  
+
   "dialog_load_title": "載入新場景",
   "dialog_load_format": "格式 / 轉換器",
   "dialog_load_map_file": "地圖檔案",
@@ -99,6 +100,8 @@
   "dialog_overlap_title": "偵測到重疊",
   "dialog_overlap_desc": "該省份與下列省份存在重疊（可能是包圍盒的誤判）。請選擇要裁剪 (CLIP) 哪些省份：",
   "dialog_overlap_province": "省份 {id}",
+  "dialog_overlap_select_all": "全選",
+  "dialog_overlap_unselect_all": "取消全選",
   "dialog_overlap_cancel": "取消繪製",
   "dialog_overlap_ignore": "忽略（正常儲存）",
   "dialog_overlap_clip": "裁剪並儲存",
@@ -149,6 +152,7 @@
 
   "dialog_island_title": "偵測到對角線連接",
   "dialog_island_desc": "在大戰略遊戲中，島嶼的對角線連接往往會導致渲染異常。我們建議將其修正為正交（'L' 形）連接。",
+  "dialog_island_drag": "拖曳以移動",
   "dialog_island_toggle": "切換路徑 (1 / 2)",
   "dialog_island_confirm": "確認修正",
   "dialog_island_ignore": "保留對角線",

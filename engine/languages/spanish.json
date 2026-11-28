@@ -77,12 +77,13 @@
   "export_map": "Mapa de Provincias",
   "export_provinces_zip": "Archivo de Provincias (.zip)",
   "export_target_only": "Solo la provincia destino",
+  "export_native_cache": "Caché Nativo del Mapa (map_cache.bin)",
   "export_btn_exporting": "Exportando...",
   "export_btn_export": "Exportar selección",
   "export_dialog_title": "Exportar archivo",
 
   "dialog_cancel": "Cancelar",
-  
+
   "dialog_load_title": "Cargar Nuevo Escenario",
   "dialog_load_format": "Formato / Convertidor",
   "dialog_load_map_file": "Archivo de Mapa",
@@ -99,6 +100,8 @@
   "dialog_overlap_title": "Superposición Detectada",
   "dialog_overlap_desc": "La provincia se cruza con las listadas a continuación (Podría ser un falso positivo del Bounding Box). Selecciona cuáles RECORTAR (CLIP):",
   "dialog_overlap_province": "Provincia {id}",
+  "dialog_overlap_select_all": "Seleccionar Todas",
+  "dialog_overlap_unselect_all": "Deseleccionar Todas",
   "dialog_overlap_cancel": "Cancelar Dibujo",
   "dialog_overlap_ignore": "Ignorar (Guardar Normalmente)",
   "dialog_overlap_clip": "Recortar y Guardar",
@@ -149,6 +152,7 @@
 
   "dialog_island_title": "Conexión Diagonal Detectada",
   "dialog_island_desc": "En los juegos de Grand Strategy, las conexiones diagonales a las islas a menudo causan anomalías de renderizado. Sugerimos corregirlo a una conexión ortogonal ('L').",
+  "dialog_island_drag": "Arrastra para mover",
   "dialog_island_toggle": "Cambiar Ruta (1 / 2)",
   "dialog_island_confirm": "Confirmar Corrección",
   "dialog_island_ignore": "Mantener Diagonal",
@@ -171,7 +175,7 @@
   "lang_delete_confirm_desc": "¿Estás seguro de que quieres eliminar \"{name}\"? Este paquete de idioma y su bandera serán eliminados permanentemente.",
   "btn_delete": "Eliminar",
   "delete_success": "¡Eliminado exitosamente!",
-  
+
   "update_available_title": "Actualización Disponible",
   "update_available_desc": "¡Una nueva versión de KatsPE está disponible! Estás usando la versión {local}, pero la {remote} ya fue lanzada. Actualiza para recibir las últimas novedades y correcciones de errores.",
   "btn_ignore": "Ignorar",

@@ -77,12 +77,13 @@
   "export_map": "Mapa de Províncias",
   "export_provinces_zip": "Arquivo de Províncias (.zip)",
   "export_target_only": "Só a província selecionada",
+  "export_native_cache": "Cache Nativo do Mapa (map_cache.bin)",
   "export_btn_exporting": "Exportando...",
   "export_btn_export": "Exportar selecionados",
   "export_dialog_title": "Exportar arquivo",
 
   "dialog_cancel": "Cancelar",
-  
+
   "dialog_load_title": "Carregar Novo Cenário",
   "dialog_load_format": "Formato / Conversor",
   "dialog_load_map_file": "Arquivo do Mapa",
@@ -99,6 +100,8 @@
   "dialog_overlap_title": "Sobreposição Detectada",
   "dialog_overlap_desc": "A província cruza com as listadas abaixo (Pode ser um falso positivo da Bounding Box). Selecione quais deseja RECORTAR:",
   "dialog_overlap_province": "Província {id}",
+  "dialog_overlap_select_all": "Selecionar Todas",
+  "dialog_overlap_unselect_all": "Desmarcar Todas",
   "dialog_overlap_cancel": "Cancelar Desenho",
   "dialog_overlap_ignore": "Ignorar (Salvar Normal)",
   "dialog_overlap_clip": "Recortar e Salvar",
@@ -149,6 +152,7 @@
 
   "dialog_island_title": "Conexão Diagonal Detectada",
   "dialog_island_desc": "Em jogos Grand Strategy, conexões diagonais para ilhas costumam causar anomalias visuais de renderização. Sugerimos corrigir para uma conexão ortogonal (em 'L').",
+  "dialog_island_drag": "Arraste para mover",
   "dialog_island_toggle": "Alternar Caminho (1 / 2)",
   "dialog_island_confirm": "Confirmar Correção",
   "dialog_island_ignore": "Manter Diagonal",
@@ -171,7 +175,7 @@
   "lang_delete_confirm_desc": "Tem certeza que deseja excluir \"{name}\"? Este pacote de idioma e sua bandeira serão removidos permanentemente.",
   "btn_delete": "Excluir",
   "delete_success": "Excluído com sucesso!",
-  
+
   "update_available_title": "Atualização Disponível",
   "update_available_desc": "Uma nova versão do KatsPE está disponível! Você está usando a versão {local}, mas a {remote} já foi lançada. Atualize para receber as últimas novidades e correções de bugs.",
   "btn_ignore": "Ignorar",

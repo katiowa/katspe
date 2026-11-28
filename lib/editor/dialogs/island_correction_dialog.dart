@@ -52,9 +52,9 @@ class IslandCorrectionOverlayWidget extends StatelessWidget {
                       style: const TextStyle(color: AppTheme.textPrimary, fontSize: 15, fontWeight: FontWeight.bold),
                     ),
                   ),
-                  const Tooltip(
-                    message: "Arraste para mover",
-                    child: MouseRegion(
+                  Tooltip(
+                    message: lang.get('dialog_island_drag'),
+                    child: const MouseRegion(
                       cursor: SystemMouseCursors.move,
                       child: Icon(Icons.open_with, color: AppTheme.textDisabled, size: 18),
                     ),
